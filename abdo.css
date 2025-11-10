@@ -1,0 +1,30 @@
+.navigation ul{
+    list-style-type: none;
+    display: flex;
+    gap: 2rem;
+
+}
+
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+   
+    max-width: 1200px;
+}
+body{
+
+    background-image: url("images/FB_IMG_1737243495778.jpg");
+    background-repeat:no-repeat ;
+    background-size: cover;
+    background-position: center;
+}
+h2{
+    color: #ebf1f1;
+}
+h3{
+    color: #ebf1f1;
+
+}
